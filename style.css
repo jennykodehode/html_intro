@@ -23,5 +23,5 @@ footer {
 /* select all tags that have the class "product-container" */
 .product-container {
     background-color: gray;
-
+margin-top: 20px;
 }
